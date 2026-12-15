@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Product & Order Management REST API
 
 Backend project using Node.js, Express.js, MongoDB and Mongoose.
@@ -91,3 +92,7 @@ Example POST body:
 6. View orders using `GET /api/orders`.
 
 This is an educational assessment starter implementation. Review and test each endpoint against your instructor's complete requirements before submission.
+=======
+# FSD-MT2_CSE11_2500320100431
+MT-2 Practical exam 
+>>>>>>> 2f1a73d1b5a1fa74265fec4c3ff49e1978237cad
